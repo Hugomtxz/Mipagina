@@ -1,0 +1,131 @@
+/* Estilos Generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Fondo gris claro */
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Contenedor Principal para centrar el contenido y simular el ancho */
+.container {
+    width: 100%;
+    max-width: 600px; /* Ancho máximo similar al de la imagen */
+    background-color: white; /* Fondo blanco para el contenido */
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #333;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Estilos del Header (Barra superior) */
+header {
+    background-color: #2c3e50; /* Fondo azul oscuro/negro */
+    color: white;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+#cambiarTema {
+    background-color: #4a5d73; /* Un gris azulado para el botón */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#cambiarTema:hover {
+    background-color: #5c748c;
+}
+
+/* Estilos de Servicios */
+.servicios-grid {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.servicio-item {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px 10px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Estilos del Formulario de Contacto */
+#contacto form {
+    display: grid;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+#contacto input[type="text"],
+#contacto input[type="email"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#contacto button[type="submit"] {
+    background-color: #007bff; /* Botón azul brillante */
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+#contacto button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* --- Estilos para Modo Oscuro (se activa con JavaScript) --- */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.dark-mode .container {
+    background-color: #2c2c2c;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode h2 {
+    color: #f0f0f0;
+}
+
+body.dark-mode .servicio-item {
+    background-color: #383838;
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+body.dark-mode input[type="text"],
+body.dark-mode input[type="email"] {
+    background-color: #444;
+    border-color: #555;
+    color: #e0e0e0;
+}
